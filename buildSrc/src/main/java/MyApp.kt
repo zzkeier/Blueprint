@@ -1,7 +1,7 @@
 @file:Suppress("unused")
 
 object MyApp {
-    const val appId = "dev.jahir.blueprint.app"
-    const val version = 260
-    const val versionName = "2.6.0"
+    const val appId = "com.materialflat.icons"
+    const val version = 1
+    const val versionName = "1.0.0"
 }

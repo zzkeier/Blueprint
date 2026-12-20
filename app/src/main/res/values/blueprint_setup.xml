@@ -48,14 +48,14 @@
     <bool name="includes_adaptive_icons">false</bool>
 
     <!-- Icon Pack designer/owner e-mail -->
-    <string name="email">someone@email.com</string>
+    <string name="email">z@ze.fyi</string>
 
     <!--
     Mail subjects for the contact e-mail (help screen) and requests e-mail
     Leave email_subject empty to use "<app name> Support"
     -->
     <string name="email_subject"></string>
-    <string name="request_title">Blueprint Icon Request</string>
+    <string name="request_title">Material Flat Icons Icon Request</string>
 
     <!--
     1. Set the max amount of apps to request.

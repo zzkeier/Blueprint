@@ -1,10 +1,10 @@
-package dev.jahir.blueprint.app
+package com.materialflat.icons
 
 /* TODO: Remove comment marks to enable
 import android.content.Context
 import com.onesignal.OSNotificationReceivedEvent
 import com.onesignal.OneSignal.OSRemoteNotificationReceivedHandler
-import dev.jahir.blueprint.app.R
+import com.materialflat.icons.R
 import dev.jahir.frames.extensions.context.color
 import dev.jahir.frames.extensions.context.hasNotificationsPermission
 import dev.jahir.frames.extensions.context.preferences

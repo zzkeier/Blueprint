@@ -3,50 +3,58 @@
 
     <version>1</version>
 
-    <category title="Latest" />
-
-    <category title="System" />
-    <item drawable="an_icon" />
-    <item drawable="andy" />
-    <item drawable="another_icon" />
-    <item drawable="icon_one" />
-    <item drawable="icon_with_a_long_name" />
-    <item drawable="icons_everywhere" />
-    <item drawable="second_icon" />
-    <item drawable="this_is_an_icon" />
-
-    <category title="Google Apps" />
-    <item drawable="an_icon" />
-    <item drawable="andy" />
-    <item drawable="another_icon" />
-    <item drawable="icon_one" />
-    <item drawable="icon_with_a_long_name" />
-    <item drawable="icons_everywhere" />
-    <item drawable="second_icon" />
-    <item drawable="this_is_an_icon" />
-
-    <category title="Games" />
-    <item drawable="a_better_camera" />
-    <item drawable="adaway" />
-    <item drawable="adobe_creative_cloud" />
-    <item drawable="afterfocus" />
-
-    <category title="Drawers" />
-    <item drawable="a_better_camera" />
-    <item drawable="aa" />
-    <item drawable="acdisplay" />
-    <item drawable="afterlight" />
-    <item drawable="airdroid" />
-    <item drawable="alarmpad" />
-
     <category title="All" />
-    <item drawable="an_icon" />
-    <item drawable="andy" />
-    <item drawable="another_icon" />
-    <item drawable="icon_one" />
-    <item drawable="icon_with_a_long_name" />
-    <item drawable="icons_everywhere" />
-    <item drawable="second_icon" />
-    <item drawable="this_is_an_icon" />
+
+    <item drawable="ic_continuous_wallpaper" />
+    <item drawable="ic_symfonium" />
+    <item drawable="ic_cmb" />
+    <item drawable="ic_lhx_music" />
+    <item drawable="ic_contacts" />
+    <item drawable="ic_clock" />
+    <item drawable="ic_files" />
+    <item drawable="ic_settings" />
+    <item drawable="ic_play_store" />
+    <item drawable="ic_trove" />
+    <item drawable="ic_keyguard" />
+    <item drawable="ic_amap" />
+    <item drawable="ic_capy_reader" />
+    <item drawable="ic_bcr" />
+    <item drawable="ic_coolapk" />
+    <item drawable="ic_deepseek" />
+    <item drawable="ic_refra" />
+    <item drawable="ic_dsh_mobile" />
+    <item drawable="ic_alipay" />
+    <item drawable="ic_duck_detector" />
+    <item drawable="ic_piliplus" />
+    <item drawable="ic_zhihu_plus" />
+    <item drawable="ic_messages" />
+    <item drawable="ic_gallery" />
+    <item drawable="ic_dialer" />
+    <item drawable="ic_microg" />
+    <item drawable="ic_jd" />
+    <item drawable="ic_xime" />
+    <item drawable="ic_droidify" />
+    <item drawable="ic_maple" />
+    <item drawable="ic_xiaoheihe" />
+    <item drawable="ic_throne" />
+    <item drawable="ic_nothing_x" />
+    <item drawable="ic_battery_guru" />
+    <item drawable="ic_task_manager" />
+    <item drawable="ic_taobao" />
+    <item drawable="ic_wechat" />
+    <item drawable="ic_wework" />
+    <item drawable="ic_unionpay" />
+    <item drawable="ic_calculator" />
+    <item drawable="ic_mihome" />
+    <item drawable="ic_xiaohongshu" />
+    <item drawable="ic_pinduoduo" />
+    <item drawable="ic_yanxiaoxia" />
+    <item drawable="ic_notepad" />
+    <item drawable="ic_idroid" />
+    <item drawable="ic_via" />
+    <item drawable="ic_v2er" />
+    <item drawable="ic_camera" />
+    <item drawable="ic_kde_connect" />
+    <item drawable="ic_s2arm" />
 
 </resources>

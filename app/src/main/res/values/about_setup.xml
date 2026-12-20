@@ -6,22 +6,22 @@
     </string-array>
 
     <string-array name="credits_titles">
-        <item>Your Name</item>
-        <item>Another Name</item>
+        <item>Jahir Fiquitiva</item>
+        <item>z</item>
     </string-array>
 
     <string-array name="credits_descriptions">
-        <item>Details of first credited person</item>
-        <item>Details of another credited person</item>
+        <item>Blueprint dashboard developer</item>
+        <item>Material Flat Icons designer</item>
     </string-array>
 
     <string-array name="credits_buttons">
-        <item>Google+|Instagram</item>
-        <item>Facebook|Website|Twitter</item>
+        <item>GitHub</item>
+        <item>Email</item>
     </string-array>
 
     <string-array name="credits_links">
-        <item>https://www.google.com/+JahirFiquitivaR|http://instagram.com/jahirfiquitiva</item>
-        <item>https://facebook.com/|https://jahir.dev/|https://twitter.com/jahirfiquitiva</item>
+        <item>https://github.com/jahirfiquitiva/Blueprint</item>
+        <item>mailto:z@ze.fyi</item>
     </string-array>
 </resources>
