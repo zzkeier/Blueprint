@@ -1,4 +1,4 @@
-package dev.jahir.blueprint.app
+package com.materialflat.icons
 
 import dev.jahir.frames.muzei.FramesArtProvider
 

@@ -1,105 +1,79 @@
-<?xml version="1.0" encoding="utf-8"?><!--suppress CheckTagEmptyBody -->
-<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="ExtraTranslation">
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
 
-    <!-- Make sure to put at least 8 icons -->
+    <!-- Icons shown in the home preview grid -->
     <string-array name="icons_preview">
-        <item>adaptive_one</item>
-        <item>adaptive_two</item>
-        <item>adaptive_three</item>
-        <item>amber_circle</item>
-        <item>amber_rectangle</item>
-        <item>amber_square</item>
-        <item>blue_circle</item>
-        <item>blue_rectangle</item>
-        <item>blue_square</item>
-        <item>purple_circle</item>
-        <item>purple_rectangle</item>
-        <item>purple_square</item>
-        <item>red_circle</item>
-        <item>red_rectangle</item>
-        <item>red_square</item>
+        <item>ic_wechat</item>
+        <item>ic_alipay</item>
+        <item>ic_taobao</item>
+        <item>ic_pinduoduo</item>
+        <item>ic_camera</item>
+        <item>ic_gallery</item>
+        <item>ic_lhx_music</item>
+        <item>ic_settings</item>
+        <item>ic_play_store</item>
+        <item>ic_piliplus</item>
+        <item>ic_xiaohongshu</item>
+        <item>ic_deepseek</item>
     </string-array>
 
-    <!-- These sections below are for your "Previews" section -->
-    <!-- These names should match YOUR actual icon names
-    	 the names used below are just for sampling purposes -->
-
-    <!-- Make sure the filters names are the same as the other arrays -->
+    <!-- Category chips in the Icons tab -->
     <string-array name="icon_filters">
         <item>all</item>
-        <item>adaptive</item>
-        <item>amber</item>
-        <item>blue</item>
-        <item>purple</item>
-        <item>red</item>
-        <item>circles</item>
-        <item>rectangles</item>
-        <item>squares</item>
     </string-array>
 
+    <!-- Full icon list (matched by the filter name above) -->
     <string-array name="all">
-        <item>amber_circle</item>
-        <item>amber_rectangle</item>
-        <item>amber_square</item>
-        <item>blue_circle</item>
-        <item>blue_rectangle</item>
-        <item>blue_square</item>
-        <item>purple_circle</item>
-        <item>purple_rectangle</item>
-        <item>purple_square</item>
-        <item>red_circle</item>
-        <item>red_rectangle</item>
-        <item>red_square</item>
-    </string-array>
-
-    <string-array name="adaptive">
-        <item>adaptive_one</item>
-        <item>adaptive_two</item>
-        <item>adaptive_three</item>
-    </string-array>
-
-    <string-array name="amber">
-        <item>amber_circle</item>
-        <item>amber_rectangle</item>
-        <item>amber_square</item>
-    </string-array>
-
-    <string-array name="blue">
-        <item>blue_circle</item>
-        <item>blue_rectangle</item>
-        <item>blue_square</item>
-    </string-array>
-
-    <string-array name="purple">
-        <item>purple_circle</item>
-        <item>purple_rectangle</item>
-        <item>purple_square</item>
-    </string-array>
-
-    <string-array name="red">
-        <item>red_circle</item>
-        <item>red_rectangle</item>
-        <item>red_square</item>
-    </string-array>
-
-    <string-array name="circles">
-        <item>amber_circle</item>
-        <item>blue_circle</item>
-        <item>purple_circle</item>
-        <item>red_circle</item>
-    </string-array>
-
-    <string-array name="rectangles">
-        <item>amber_rectangle</item>
-        <item>blue_rectangle</item>
-        <item>purple_rectangle</item>
-        <item>red_rectangle</item>
-    </string-array>
-
-    <string-array name="squares">
-        <item>amber_square</item>
-        <item>blue_square</item>
-        <item>purple_square</item>
-        <item>red_square</item>
+        <item>ic_continuous_wallpaper</item>
+        <item>ic_symfonium</item>
+        <item>ic_cmb</item>
+        <item>ic_lhx_music</item>
+        <item>ic_contacts</item>
+        <item>ic_clock</item>
+        <item>ic_files</item>
+        <item>ic_settings</item>
+        <item>ic_play_store</item>
+        <item>ic_trove</item>
+        <item>ic_keyguard</item>
+        <item>ic_amap</item>
+        <item>ic_capy_reader</item>
+        <item>ic_bcr</item>
+        <item>ic_coolapk</item>
+        <item>ic_deepseek</item>
+        <item>ic_refra</item>
+        <item>ic_dsh_mobile</item>
+        <item>ic_alipay</item>
+        <item>ic_duck_detector</item>
+        <item>ic_piliplus</item>
+        <item>ic_zhihu_plus</item>
+        <item>ic_messages</item>
+        <item>ic_gallery</item>
+        <item>ic_dialer</item>
+        <item>ic_microg</item>
+        <item>ic_jd</item>
+        <item>ic_xime</item>
+        <item>ic_droidify</item>
+        <item>ic_maple</item>
+        <item>ic_xiaoheihe</item>
+        <item>ic_throne</item>
+        <item>ic_nothing_x</item>
+        <item>ic_battery_guru</item>
+        <item>ic_task_manager</item>
+        <item>ic_taobao</item>
+        <item>ic_wechat</item>
+        <item>ic_wework</item>
+        <item>ic_unionpay</item>
+        <item>ic_calculator</item>
+        <item>ic_mihome</item>
+        <item>ic_xiaohongshu</item>
+        <item>ic_pinduoduo</item>
+        <item>ic_yanxiaoxia</item>
+        <item>ic_notepad</item>
+        <item>ic_idroid</item>
+        <item>ic_via</item>
+        <item>ic_v2er</item>
+        <item>ic_camera</item>
+        <item>ic_kde_connect</item>
+        <item>ic_s2arm</item>
     </string-array>
 </resources>

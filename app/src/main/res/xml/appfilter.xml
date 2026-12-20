@@ -1,48 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <resources>
 
-    <item
-        component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity}"
-        drawable="people" />
-
-    <item
-        component="ComponentInfo{/com.android.contacts.DialtactsContactsEntryActivity}"
-        drawable="people" />
-
-    <item
-        component="ComponentInfo{com.android.contacts/}"
-        drawable="people" />
-
-    <item
-        component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity}"
-        drawable="" />
-
-    <item
-        component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity}"
-        drawable="something" />
-
-    <item
-        component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity}"
-        drawable="icon" />
-
-    <item
-        component="ComponentInfo{/com.android.contacts.DialtactsContactsEntryActivity}"
-        drawable="phone" />
-
-    <item
-        component="ComponentInfo{com.android.contacts/}"
-        drawable="contacts" />
-
-    <item
-        component="ComponentInfo{}"
-        drawable="cell" />
-
-    <item
-        component="ComponentInfo{/}"
-        drawable="an_icon" />
-
-    <item
-        component="ComponentInfo{com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity}"
-        drawable="" />
+    <item component="ComponentInfo{app.continuouswallpaper/app.continuouswallpaper.EditorActivity}" drawable="ic_continuous_wallpaper" />
+    <item component="ComponentInfo{app.symfonik.music.player/app.symfonik.ui.MainActivity}" drawable="ic_symfonium" />
+    <item component="ComponentInfo{cmb.pb/cmb.pb.app.mainframe.container.PBMainActivity}" drawable="ic_cmb" />
+    <item component="ComponentInfo{cn.toside.music.mobile/cn.toside.music.mobile.MainActivity}" drawable="ic_lhx_music" />
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts" />
+    <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_files" />
+    <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />
+    <item component="ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}" drawable="ic_play_store" />
+    <item component="ComponentInfo{com.app.market/com.app.market.MainActivity}" drawable="ic_trove" />
+    <item component="ComponentInfo{com.artemchep.keyguard/com.artemchep.keyguard.android.MainActivity}" drawable="ic_keyguard" />
+    <item component="ComponentInfo{com.autonavi.minimap/com.autonavi.map.activity.SplashActivity}" drawable="ic_amap" />
+    <item component="ComponentInfo{com.capyreader.app/com.capyreader.app.MainActivity}" drawable="ic_capy_reader" />
+    <item component="ComponentInfo{com.chiller3.bcr/com.chiller3.bcr.settings.SettingsActivityLauncher}" drawable="ic_bcr" />
+    <item component="ComponentInfo{com.coolapk.market/com.coolapk.market.view.main.MainActivity}" drawable="ic_coolapk" />
+    <item component="ComponentInfo{com.deepseek.chat/com.deepseek.chat.MainActivity}" drawable="ic_deepseek" />
+    <item component="ComponentInfo{com.dot.gallery/com.dot.gallery.Launcher_ReFra_GalleryLogo}" drawable="ic_refra" />
+    <item component="ComponentInfo{com.dshtauri.dshbridge/com.dshtauri.dshbridge.MainActivity}" drawable="ic_dsh_mobile" />
+    <item component="ComponentInfo{com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin}" drawable="ic_alipay" />
+    <item component="ComponentInfo{com.eltavine.duckdetector/android.app.NativeActivity}" drawable="ic_duck_detector" />
+    <item component="ComponentInfo{com.example.piliplus/com.example.piliplus.MainActivity}" drawable="ic_piliplus" />
+    <item component="ComponentInfo{com.github.zly2006.zhplus.lite/com.github.zly2006.zhihu.MainActivity}" drawable="ic_zhihu_plus" />
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}" drawable="ic_messages" />
+    <item component="ComponentInfo{com.google.android.apps.photosgo/com.google.android.apps.photosgo.home.HomeActivity}" drawable="ic_gallery" />
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="ic_dialer" />
+    <item component="ComponentInfo{com.google.android.gms/org.microg.gms.ui.SettingsActivity}" drawable="ic_microg" />
+    <item component="ComponentInfo{com.jingdong.app.mall/com.jingdong.app.mall.MainFrameActivity}" drawable="ic_jd" />
+    <item component="ComponentInfo{com.kingzcheung.xime/com.kingzcheung.xime.MainActivity}" drawable="ic_xime" />
+    <item component="ComponentInfo{com.looker.droidify/com.looker.droidify.MainActivity}" drawable="ic_droidify" />
+    <item component="ComponentInfo{com.maple.detect/com.maple.detect.MainActivity}" drawable="ic_maple" />
+    <item component="ComponentInfo{com.max.xiaoheihe/com.max.xiaoheihe.SplashActivity}" drawable="ic_xiaoheihe" />
+    <item component="ComponentInfo{com.nb4a.throne/io.nekohasekai.sagernet.ui.MainActivity}" drawable="ic_throne" />
+    <item component="ComponentInfo{com.nothing.smartcenter/com.nothing.smartcenter.host.MainActivity}" drawable="ic_nothing_x" />
+    <item component="ComponentInfo{com.paget96.batteryguru/com.paget96.batteryguru.activities.SplashScreen}" drawable="ic_battery_guru" />
+    <item component="ComponentInfo{com.rk.taskmanager/com.rk.taskmanager.MainActivity}" drawable="ic_task_manager" />
+    <item component="ComponentInfo{com.taobao.taobao/com.taobao.tao.welcome.Welcome}" drawable="ic_taobao" />
+    <item component="ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}" drawable="ic_wechat" />
+    <item component="ComponentInfo{com.tencent.wework/com.tencent.wework.launch.LaunchSplashActivity}" drawable="ic_wework" />
+    <item component="ComponentInfo{com.unionpay/com.unionpay.activity.UPActivityMain}" drawable="ic_unionpay" />
+    <item component="ComponentInfo{com.vagujhelyigergely.calculatorm3/com.vagujhelyigergely.calculatorm3.MainActivity}" drawable="ic_calculator" />
+    <item component="ComponentInfo{com.xiaomi.smarthome/com.xiaomi.smarthome.SmartHomeMainActivity}" drawable="ic_mihome" />
+    <item component="ComponentInfo{com.xingin.xhs/com.xingin.xhs.index.v2.IndexActivityV2}" drawable="ic_xiaohongshu" />
+    <item component="ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}" drawable="ic_pinduoduo" />
+    <item component="ComponentInfo{com.yinyan.yxx.app/com.cfs.app.ui.activity.sp.SpActivity}" drawable="ic_yanxiaoxia" />
+    <item component="ComponentInfo{com.ze.notepad/com.ze.notepad.MainActivity}" drawable="ic_notepad" />
+    <item component="ComponentInfo{dev.idroid.panel/dev.idroid.panel.MainActivity}" drawable="ic_idroid" />
+    <item component="ComponentInfo{mark.via.gp/mark.via.Shell}" drawable="ic_via" />
+    <item component="ComponentInfo{me.ghui.v2er/me.ghui.v2er.module.general.RouteActivity}" drawable="ic_v2er" />
+    <item component="ComponentInfo{org.codeaurora.snapcam/com.android.camera.CameraLauncher}" drawable="ic_camera" />
+    <item component="ComponentInfo{org.kde.kdeconnect_tp/org.kde.kdeconnect.ui.MainActivity}" drawable="ic_kde_connect" />
+    <item component="ComponentInfo{org.s2arm.android/org.s2arm.android.IconEntryActivity}" drawable="ic_s2arm" />
 
 </resources>

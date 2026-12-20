@@ -1,9 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appmap>
 
-    <!-- Contacts App -->
-    <item
-        class="com.android.contacts.DialtactsContactsEntryActivity"
-        name="people" />
+    <item class="app.continuouswallpaper.EditorActivity" name="ic_continuous_wallpaper" />
+    <item class="app.symfonik.ui.MainActivity" name="ic_symfonium" />
+    <item class="cmb.pb.app.mainframe.container.PBMainActivity" name="ic_cmb" />
+    <item class="cn.toside.music.mobile.MainActivity" name="ic_lhx_music" />
+    <item class="com.android.contacts.activities.PeopleActivity" name="ic_contacts" />
+    <item class="com.android.deskclock.DeskClock" name="ic_clock" />
+    <item class="com.android.documentsui.LauncherActivity" name="ic_files" />
+    <item class="com.android.settings.Settings" name="ic_settings" />
+    <item class="com.android.vending.AssetBrowserActivity" name="ic_play_store" />
+    <item class="com.app.market.MainActivity" name="ic_trove" />
+    <item class="com.artemchep.keyguard.android.MainActivity" name="ic_keyguard" />
+    <item class="com.autonavi.map.activity.SplashActivity" name="ic_amap" />
+    <item class="com.capyreader.app.MainActivity" name="ic_capy_reader" />
+    <item class="com.chiller3.bcr.settings.SettingsActivityLauncher" name="ic_bcr" />
+    <item class="com.coolapk.market.view.main.MainActivity" name="ic_coolapk" />
+    <item class="com.deepseek.chat.MainActivity" name="ic_deepseek" />
+    <item class="com.dot.gallery.Launcher_ReFra_GalleryLogo" name="ic_refra" />
+    <item class="com.dshtauri.dshbridge.MainActivity" name="ic_dsh_mobile" />
+    <item class="com.eg.android.AlipayGphone.AlipayLogin" name="ic_alipay" />
+    <item class="android.app.NativeActivity" name="ic_duck_detector" />
+    <item class="com.example.piliplus.MainActivity" name="ic_piliplus" />
+    <item class="com.github.zly2006.zhihu.MainActivity" name="ic_zhihu_plus" />
+    <item class="com.google.android.apps.messaging.ui.ConversationListActivity" name="ic_messages" />
+    <item class="com.google.android.apps.photosgo.home.HomeActivity" name="ic_gallery" />
+    <item class="com.google.android.dialer.extensions.GoogleDialtactsActivity" name="ic_dialer" />
+    <item class="org.microg.gms.ui.SettingsActivity" name="ic_microg" />
+    <item class="com.jingdong.app.mall.MainFrameActivity" name="ic_jd" />
+    <item class="com.kingzcheung.xime.MainActivity" name="ic_xime" />
+    <item class="com.looker.droidify.MainActivity" name="ic_droidify" />
+    <item class="com.maple.detect.MainActivity" name="ic_maple" />
+    <item class="com.max.xiaoheihe.SplashActivity" name="ic_xiaoheihe" />
+    <item class="io.nekohasekai.sagernet.ui.MainActivity" name="ic_throne" />
+    <item class="com.nothing.smartcenter.host.MainActivity" name="ic_nothing_x" />
+    <item class="com.paget96.batteryguru.activities.SplashScreen" name="ic_battery_guru" />
+    <item class="com.rk.taskmanager.MainActivity" name="ic_task_manager" />
+    <item class="com.taobao.tao.welcome.Welcome" name="ic_taobao" />
+    <item class="com.tencent.mm.ui.LauncherUI" name="ic_wechat" />
+    <item class="com.tencent.wework.launch.LaunchSplashActivity" name="ic_wework" />
+    <item class="com.unionpay.activity.UPActivityMain" name="ic_unionpay" />
+    <item class="com.vagujhelyigergely.calculatorm3.MainActivity" name="ic_calculator" />
+    <item class="com.xiaomi.smarthome.SmartHomeMainActivity" name="ic_mihome" />
+    <item class="com.xingin.xhs.index.v2.IndexActivityV2" name="ic_xiaohongshu" />
+    <item class="com.xunmeng.pinduoduo.ui.activity.MainFrameActivity" name="ic_pinduoduo" />
+    <item class="com.cfs.app.ui.activity.sp.SpActivity" name="ic_yanxiaoxia" />
+    <item class="com.ze.notepad.MainActivity" name="ic_notepad" />
+    <item class="dev.idroid.panel.MainActivity" name="ic_idroid" />
+    <item class="mark.via.Shell" name="ic_via" />
+    <item class="me.ghui.v2er.module.general.RouteActivity" name="ic_v2er" />
+    <item class="com.android.camera.CameraLauncher" name="ic_camera" />
+    <item class="org.kde.kdeconnect.ui.MainActivity" name="ic_kde_connect" />
+    <item class="org.s2arm.android.IconEntryActivity" name="ic_s2arm" />
 
 </appmap>

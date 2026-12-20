@@ -57,4 +57,6 @@
     <color name="amoledThemeSnackbarTextColor">#de000000</color>
     <color name="amoledThemeSnackbarButtonColor">#3c9983</color>
 
+    <!-- Material Flat Icons launcher icon background -->
+    <color name="ic_launcher_background_mfi">#ECEFF1</color>
 </resources>
