@@ -53,4 +53,9 @@
     <item component="ComponentInfo{org.kde.kdeconnect_tp/org.kde.kdeconnect.ui.MainActivity}" drawable="ic_kde_connect" />
     <item component="ComponentInfo{org.s2arm.android/org.s2arm.android.IconEntryActivity}" drawable="ic_s2arm" />
 
+    <item component="ComponentInfo{com.droiddeck.launcher/com.droiddeck.launcher.MainActivity}" drawable="ic_droiddeck" />
+    <item component="ComponentInfo{io.github.vvb2060.keyattestation/io.github.vvb2060.keyattestation.home.HomeActivity}" drawable="ic_key_attestation" />
+    <item component="ComponentInfo{rp.rkp/rp.rkp.MainActivity}" drawable="ic_rkpconfig" />
+    <item component="ComponentInfo{com.xunlei.downloadprovider/com.xunlei.downloadprovider.launch.LaunchActivity}" drawable="ic_xunlei" />
+
 </resources>

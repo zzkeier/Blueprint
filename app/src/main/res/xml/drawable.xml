@@ -57,4 +57,9 @@
     <item drawable="ic_kde_connect" />
     <item drawable="ic_s2arm" />
 
+    <item drawable="ic_droiddeck" />
+    <item drawable="ic_key_attestation" />
+    <item drawable="ic_rkpconfig" />
+    <item drawable="ic_xunlei" />
+
 </resources>

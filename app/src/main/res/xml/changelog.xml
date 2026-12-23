@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <version title="v1.0.0" />
-    <item text="Initial release with 51 flat Material Design icons" />
+    <item text="Initial release with 55 flat Material Design icons" />
     <item text="Icons designed around each app's purpose" />
     <item text="Bonus Blueprint icon-pack features: apply, requests, help and settings" />
     <item text="" /> <!-- this one is empty and therefore ignored -->

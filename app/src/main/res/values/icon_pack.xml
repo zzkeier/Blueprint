@@ -75,5 +75,9 @@
         <item>ic_camera</item>
         <item>ic_kde_connect</item>
         <item>ic_s2arm</item>
+        <item>ic_droiddeck</item>
+        <item>ic_key_attestation</item>
+        <item>ic_rkpconfig</item>
+        <item>ic_xunlei</item>
     </string-array>
 </resources>

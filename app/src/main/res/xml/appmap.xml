@@ -53,4 +53,9 @@
     <item class="org.kde.kdeconnect.ui.MainActivity" name="ic_kde_connect" />
     <item class="org.s2arm.android.IconEntryActivity" name="ic_s2arm" />
 
+    <item class="com.droiddeck.launcher.MainActivity" name="ic_droiddeck" />
+    <item class="io.github.vvb2060.keyattestation.home.HomeActivity" name="ic_key_attestation" />
+    <item class="rp.rkp.MainActivity" name="ic_rkpconfig" />
+    <item class="com.xunlei.downloadprovider.launch.LaunchActivity" name="ic_xunlei" />
+
 </appmap>
