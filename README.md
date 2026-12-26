@@ -5,14 +5,14 @@ A flat Material Design icon pack for Android, built on the [Blueprint](https://g
 - **App name:** Material Flat Icons
 - **Package / application ID:** `com.materialflat.icons`
 - **Version:** 1.0.0 (1)
-- **Icons:** 55 apps (third-party and launcher-visible system apps), 192×192 RGBA, flat solid colors with a soft downward shadow
-- **Supported screens:** 55 resolved launcher components listed in `appfilter.xml`
+- **Icons:** 59 apps (third-party and launcher-visible system apps), 192×192 RGBA, flat solid colors with a soft downward shadow
+- **Supported screens:** 59 resolved launcher components listed in `appfilter.xml`
 
 ## Repository layout
 
 | Path | Purpose |
 | --- | --- |
-| `app/src/main/res/drawable-nodpi/ic_*.png` | The 55 icon-pack icons (192×192 PNG) |
+| `app/src/main/res/drawable-nodpi/ic_*.png` | The 59 icon-pack icons (192×192 PNG) |
 | `app/src/main/res/xml/appfilter.xml` | ComponentInfo → drawable mapping used in the APK |
 | `app/src/main/assets/appfilter.xml` | Same mapping, read by third-party launchers |
 | `app/src/main/res/xml/drawable.xml` + `assets/drawable.xml` | Drawable list (res and assets copies are identical) |

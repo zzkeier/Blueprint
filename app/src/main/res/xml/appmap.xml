@@ -58,4 +58,9 @@
     <item class="rp.rkp.MainActivity" name="ic_rkpconfig" />
     <item class="com.xunlei.downloadprovider.launch.LaunchActivity" name="ic_xunlei" />
 
+    <item class="tv.danmaku.bili.MainActivityV2" name="ic_bilibili" />
+    <item class="com.anthropic.claude.mainactivity.MainActivity" name="ic_claude" />
+    <item class="com.nmc.android.ui.LauncherActivity" name="ic_nextcloud" />
+    <item class="gr.nikolasspyr.integritycheck.MainActivity" name="ic_play_integrity" />
+
 </appmap>

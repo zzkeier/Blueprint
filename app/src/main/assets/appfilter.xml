@@ -58,4 +58,9 @@
     <item component="ComponentInfo{rp.rkp/rp.rkp.MainActivity}" drawable="ic_rkpconfig" />
     <item component="ComponentInfo{com.xunlei.downloadprovider/com.xunlei.downloadprovider.launch.LaunchActivity}" drawable="ic_xunlei" />
 
+    <item component="ComponentInfo{com.bilibili.app.in/tv.danmaku.bili.MainActivityV2}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="ic_claude" />
+    <item component="ComponentInfo{com.nextcloud.client/com.nmc.android.ui.LauncherActivity}" drawable="ic_nextcloud" />
+    <item component="ComponentInfo{gr.nikolasspyr.integritycheck/gr.nikolasspyr.integritycheck.MainActivity}" drawable="ic_play_integrity" />
+
 </resources>

@@ -79,5 +79,9 @@
         <item>ic_key_attestation</item>
         <item>ic_rkpconfig</item>
         <item>ic_xunlei</item>
+        <item>ic_bilibili</item>
+        <item>ic_claude</item>
+        <item>ic_nextcloud</item>
+        <item>ic_play_integrity</item>
     </string-array>
 </resources>

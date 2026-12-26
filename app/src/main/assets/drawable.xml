@@ -62,4 +62,9 @@
     <item drawable="ic_rkpconfig" />
     <item drawable="ic_xunlei" />
 
+    <item drawable="ic_bilibili" />
+    <item drawable="ic_claude" />
+    <item drawable="ic_nextcloud" />
+    <item drawable="ic_play_integrity" />
+
 </resources>
